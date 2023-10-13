@@ -2,8 +2,6 @@ Welcome to the Cantina wiki!
 
 # Canteen tickets 
 
-Bom dia!
-
 The goal of this wiki is to provide an example for documentation.
 
 The project purpose is the development of a software solution, but it will focus on the activities of software analysis and software design. For demo, we will use the software system implemented to manage the tickets for the IPCA's canteens.
