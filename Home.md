@@ -1,6 +1,8 @@
 Welcome to the Cantina wiki!
 
-# Canteen tickets
+# Canteen tickets 
+
+Bom dia!
 
 The goal of this wiki is to provide an example for documentation.
 
