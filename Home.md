@@ -10,13 +10,13 @@ The project purpose is the development of a software solution, but it will focus
 
 It will consist of 7 sprints:
 
-* Sprint01 — [Project Vision](SP01.ProjetVision.md)
+* Sprint01 — [Project Vision](SP01.ProjetVision)
 
-* Sprint02 — [Business Definition](SP02.BusinessDef.md)
+* Sprint02 — [Business Definition](SP02.BusinessDef)
 
-* Sprint03 — [Requirements](SP03.Requirements.md)
+* Sprint03 — [Requirements](SP03.Requirements)
 
-* Sprint04 — [Project Planning](SP04.ProjectPlan.md)
+* Sprint04 — [Project Planning](SP04.ProjectPlan)
 
 * Sprint05 — [Development 01](SP05.SprintDev)
 
